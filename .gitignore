@@ -1,0 +1,9 @@
+/dist
+/node_modules
+.angular/
+.env
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
